@@ -1,0 +1,17 @@
+{
+  "name": "aymist-web-app",
+  "version": "1.0.0",
+  "description": "AYMIST Personal Care storefront powered by Node.js",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true
+}

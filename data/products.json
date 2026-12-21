@@ -1,0 +1,101 @@
+{
+  "store": {
+    "name": "AYMIST",
+    "legalName": "AYMIST Personal Care",
+    "tagline": "Natural odor control and premium fragrances designed for modern everyday confidence.",
+    "whatsappNumber": "916375864957",
+    "phoneDisplay": "+91 63758 64957",
+    "phoneHref": "+916375864957",
+    "email": "aymist.contact@gmail.com",
+    "address": "Ratanada, Jodhpur, Rajasthan",
+    "hours": "Mon to Sat, 9:00 AM to 6:00 PM",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "orderNote": "Price, delivery aur payment WhatsApp par confirm honge."
+  },
+  "products": [
+    {
+      "id": "spray",
+      "name": "Odor Control Body Spray",
+      "cat": "Odor Control",
+      "size": "60 ml",
+      "price": 0,
+      "short": "Alum-based freshness for underarms, feet and body.",
+      "info": "Targets odor-causing bacteria instead of only covering the smell.",
+      "use": "Spray on clean, dry skin before your perfume.",
+      "img": [
+        "/images/img-0add4372.jpg",
+        "/images/img-aa0ae494.jpg"
+      ]
+    },
+    {
+      "id": "haze",
+      "name": "Sunny Haze",
+      "cat": "Perfume",
+      "size": "50 ml",
+      "price": 0,
+      "short": "A fresh, bright scent for everyday moments.",
+      "info": "An everyday perfume from the AYMIST collection.",
+      "use": "Spray on pulse points after odor control.",
+      "img": [
+        "/images/img-5601c8e7.jpg",
+        "/images/img-6fcff862.jpg"
+      ]
+    },
+    {
+      "id": "bloom",
+      "name": "Crystal Bloom",
+      "cat": "Perfume",
+      "size": "50 ml",
+      "price": 0,
+      "short": "A soft, floral-inspired fragrance.",
+      "info": "A floral-inspired perfume from the AYMIST collection.",
+      "use": "Spray on pulse points after odor control.",
+      "img": [
+        "/images/img-75b7a3b0.jpg"
+      ]
+    },
+    {
+      "id": "oud",
+      "name": "Royal Oud",
+      "cat": "Perfume",
+      "size": "",
+      "price": 0,
+      "short": "A rich, warm signature scent.",
+      "info": "A premium perfume for a confident signature.",
+      "use": "Spray on pulse points after odor control.",
+      "img": [
+        "/images/img-36dd3d67.jpg",
+        "/images/img-1fcfb348.jpg"
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "Premium Rose Water",
+      "cat": "Skin Care",
+      "size": "",
+      "price": 0,
+      "short": "A gentle addition to your daily skin routine.",
+      "info": "Rose water for your everyday skin care.",
+      "use": "Mist on clean skin. Patch test before first use.",
+      "img": [
+        "/images/img-9e9a544d.jpg",
+        "/images/img-41fa5c98.jpg"
+      ]
+    },
+    {
+      "id": "gly",
+      "name": "Pure Glycerin",
+      "cat": "Skin Care",
+      "size": "",
+      "price": 0,
+      "short": "For skin care, hair care and DIY cosmetics.",
+      "info": "Cosmetic grade glycerin. For external use only.",
+      "use": "Dilute before applying. Patch test before first use.",
+      "img": [
+        "/images/img-54aad0e4.jpg",
+        "/images/img-d958b2ec.jpg"
+      ]
+    }
+  ]
+}
